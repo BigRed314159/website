@@ -24,7 +24,7 @@ p {margin-top: 0.5rem; margin-bottom: 0.5rem; }
 	width: 100%;
 	text-align: center;
 }
-.project-table td { width: 50%; }
+.project-table td { width: 33%; }
 .my-footer { text-align: center; color: grey; font-size: 0.7em; }
 .content { min-height: calc(100vh - 2.8rem) }
 @media (max-width : 500px) {

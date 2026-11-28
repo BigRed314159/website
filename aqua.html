@@ -14,26 +14,24 @@
 <div class="image-text-wrap">
 <img src="aqua.webp" alt="an autonomous surface vessel" width="30%">
 <h3>Autonomous Surface Vessel Design Team</h3>
-<p>I am currently the Director of Autonomy for <a href="https://aquatonomous.vercel.app/">Aquatonomous</a>, a design team building an autonomous surface vessel for ecological research and for the <a href="https://roboboat.org/">Roboboat</a> competition. 
+<p>I am currently the Software Director for <a href="https://aquatonomous.vercel.app/">Aquatonomous</a>, a design team building an autonomous surface vessel for ecological research and for the <a href="https://roboboat.org/">Roboboat</a> competition. 
+My subteam and I are responsible for the boat's computer vision, mapping, and path planning. 
 <br><br>
-My team and I are responsible for the boat's computer vision, mapping, and path planning. 
-My contributions are mainly to the design of the autonomy pipeline, administering the team's ROS2 environment including MAVROS and launch files, and using the boat's microphone to recognize sound signals. 
+I was also the software director last year, when we placed third in the Roboboat competition and won a $1750 prize.
 <br><br>
 At a high level, the boat's autonomy pipeline has computer vision, mapping, and path planning stages. 
-The computer vision stage uses a YOLO model to classify buoys and other boats. 
-The mapping stage uses DBSCAN clustering on the LIDAR pointcloud to detect and localize obstacles. 
-Data from computer vision is then used to classify obstacles.
-A behavior tree is used to determine the next waypoint the boat must reach to complete its tasks. 
-A potential fields algorithm is used to navigate to that location. 
+The computer vision stage identifies buoys and other objects in the boat's environment and localizes them using lidar. 
+The mapping stage takes the current detections and estimates a global map of the boat's environment. 
+The planning stage uses a behaviour tree to navigate the boat around the course to score points. 
 <br><br>
-In the previous year I was a general member of the autonomy team and worked on path planning.
+Two years ago I was a general member of the autonomy team working on path planning.
 </p>
 <span><span>
 </div>
 </div>
 <footer class="my-footer">
 <hr>
-<p>&copy; 2025 Ethan Astri</p>
+<p>&copy; 2026 Ethan Astri</p>
 </footer>
 </body>
 </html>
